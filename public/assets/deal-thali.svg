@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 560" fill="none">
+  <defs><linearGradient id="bg" x1="70" y1="10" x2="510" y2="540" gradientUnits="userSpaceOnUse"><stop stop-color="#869173"/><stop offset="1" stop-color="#596B54"/></linearGradient><linearGradient id="steel" x1="120" y1="90" x2="490" y2="480" gradientUnits="userSpaceOnUse"><stop stop-color="#F3E9D6"/><stop offset=".5" stop-color="#C8BCA4"/><stop offset="1" stop-color="#EFE5D1"/></linearGradient><filter id="sh"><feGaussianBlur stdDeviation="13"/></filter></defs>
+  <path fill="url(#bg)" d="M0 0h600v560H0z"/><path stroke="#F3EAD7" stroke-opacity=".13" d="M0 76h600M0 84h600M64 0v560"/>
+  <ellipse cx="304" cy="305" rx="238" ry="199" fill="#243528" fill-opacity=".3" filter="url(#sh)"/><circle cx="300" cy="270" r="221" fill="url(#steel)"/><circle cx="300" cy="270" r="190" fill="#E7D9BF"/><circle cx="300" cy="270" r="153" fill="#B7A88E"/>
+  <circle cx="300" cy="270" r="136" fill="#F6ECD9"/>
+  <circle cx="252" cy="226" r="68" fill="#A8673F"/><circle cx="252" cy="226" r="59" fill="#D38A4B"/><circle cx="252" cy="226" r="47" fill="#E4AA61"/>
+  <g fill="#F4D27C"><circle cx="225" cy="217" r="4"/><circle cx="258" cy="242" r="5"/><circle cx="272" cy="204" r="4"/><circle cx="242" cy="194" r="3"/></g>
+  <circle cx="365" cy="217" r="48" fill="#AF633C"/><circle cx="365" cy="217" r="40" fill="#D88E51"/><circle cx="365" cy="217" r="30" fill="#F0C16F"/>
+  <g fill="#4F7146"><circle cx="355" cy="211" r="4"/><circle cx="375" cy="223" r="4"/><circle cx="370" cy="204" r="3"/></g>
+  <circle cx="228" cy="325" r="41" fill="#A7653C"/><circle cx="228" cy="325" r="33" fill="#E3BD78"/><path stroke="#F2E4BF" stroke-width="5" d="M209 326h38M228 307v37"/>
+  <circle cx="328" cy="329" r="53" fill="#A7653C"/><circle cx="328" cy="329" r="44" fill="#557548"/><circle cx="328" cy="329" r="34" fill="#739158"/><path fill="#EFC66F" d="M301 319c14-20 34-12 39-2-8 15-21 22-39 2Z"/>
+  <path fill="#9F5936" d="M420 338c-8-32 11-53 39-47 4 27-12 43-39 47Zm9-27c0-21 15-36 33-35 4 20-8 34-33 35Z"/><path stroke="#4D7147" stroke-width="5" d="M419 344c10-27 23-43 44-59"/>
+  <circle cx="152" cy="165" r="5" fill="#F4E9D4" fill-opacity=".8"/><circle cx="438" cy="160" r="4" fill="#F4E9D4" fill-opacity=".8"/><circle cx="176" cy="383" r="4" fill="#F4E9D4" fill-opacity=".8"/>
+</svg>
